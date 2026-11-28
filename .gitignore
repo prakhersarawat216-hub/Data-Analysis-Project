@@ -1,0 +1,21 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Local notebook/runtime outputs
+*.log
+
+# Power BI local cache
+*.pbi/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Do not ignore source data or verified project deliverables

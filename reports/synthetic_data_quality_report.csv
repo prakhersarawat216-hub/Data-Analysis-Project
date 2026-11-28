@@ -1,0 +1,15 @@
+metric,value
+raw_rows,10250
+cleaned_rows,10000
+duplicates_removed,250
+missing_budget,780
+invalid_budget,208
+missing_rating,687
+invalid_rating,75
+negative_revenue,518
+invalid_date,395
+invalid_year,145
+invalid_runtime,296
+revenue_mismatch,773
+genre_normalized,5425
+country_normalized,3705

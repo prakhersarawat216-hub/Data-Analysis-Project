@@ -1,0 +1,37 @@
+{
+  "total_movies": 10000,
+  "total_worldwide_revenue": 5259988639492.0,
+  "average_movie_budget": 100803240.12427874,
+  "average_imdb_rating": 5.6194089629790005,
+  "median_worldwide_revenue": 516800000.0,
+  "highest_grossing_movie": "Beyond Night 05026",
+  "highest_grossing_revenue": 1492759999.0,
+  "highest_rated_movie_min_100k_votes": "Bright Journey 04743",
+  "highest_rated_movie_value": 9.9,
+  "average_revenue_by_genre": {
+    "Animation": 544515894.2651727,
+    "Horror": 543770723.5645162,
+    "Drama": 543622181.5822551,
+    "Romance": 542214876.6794872,
+    "Adventure": 541482992.3859965,
+    "Science Fiction": 540712246.0854701,
+    "Action": 537135497.1767956,
+    "Comedy": 533057617.6516746,
+    "Thriller": 527156978.4314442
+  },
+  "average_rating_by_genre": {
+    "Animation": 5.702140077821012,
+    "Horror": 5.687369420702754,
+    "Thriller": 5.664251207729468,
+    "Science Fiction": 5.638761238761238,
+    "Action": 5.602857142857142,
+    "Adventure": 5.59532888465205,
+    "Drama": 5.572682926829268,
+    "Comedy": 5.563508064516129,
+    "Romance": 5.545384615384616
+  },
+  "budget_revenue_correlation": 0.00492946678541567,
+  "currency_note": "Synthetic values contain mixed source currencies. Aggregates are not currency-normalized.",
+  "profit_definition": "Worldwide revenue minus budget; valid only for rows with valid positive budgets.",
+  "roi_definition": "((Worldwide revenue - Budget) / Budget) * 100; ROI is null for missing or non-positive budgets."
+}

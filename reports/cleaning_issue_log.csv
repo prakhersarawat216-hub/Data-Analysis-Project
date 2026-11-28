@@ -1,0 +1,13 @@
+issue,rule_applied,rows_affected,explanation
+Duplicate movie records,Keep the first occurrence of each movie_id,250,Duplicate occurrences are removed from cleaned output.
+Missing budgets,Retain missing value; do not impute,780,Blank budgets remain blank and are excluded from ROI.
+Invalid budgets,Set non-positive budgets to blank,208,Negative and zero budgets are not usable financial values.
+Missing ratings,Retain missing value,687,Missing ratings are excluded from rating averages.
+Ratings outside 0-10,Set out-of-range ratings to blank,75,Invalid ratings are not replaced with defaults.
+Negative revenue,Set negative regional revenue to blank,518,Negative values are invalid and excluded.
+Invalid release dates,Set unparsable dates to blank,395,No assumed date is created.
+Invalid or inconsistent release years,Flag and derive year from valid date when possible,145,Year and date consistency is enforced where dates exist.
+Invalid runtimes,Set runtime outside 40-300 minutes to blank,296,Unrealistic runtimes are excluded.
+Worldwide revenue mismatch,Retain reported value and add mismatch status,773,Reported revenue is not silently rewritten.
+Inconsistent genres,Map known capitalization and Sci-Fi variants,5425,Canonical genre labels are applied.
+Inconsistent countries,Map USA/US and UK/United Kingdom,3705,Canonical country labels are applied.

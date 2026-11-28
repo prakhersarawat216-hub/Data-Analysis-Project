@@ -1,0 +1,61 @@
+-- Add these measures to the Fact Movie Performance table in Power BI.
+
+Total Movies =
+DISTINCTCOUNT('Fact Movie Performance'[movie_key])
+
+Total Worldwide Revenue =
+SUM('Fact Movie Performance'[worldwide_revenue])
+
+Total Domestic Revenue =
+SUM('Fact Movie Performance'[domestic_revenue])
+
+Total International Revenue =
+SUM('Fact Movie Performance'[international_revenue])
+
+Average IMDb Rating =
+AVERAGEX(
+    FILTER(
+        'Fact Movie Performance',
+        NOT(ISBLANK('Fact Movie Performance'[imdb_rating]))
+    ),
+    'Fact Movie Performance'[imdb_rating]
+)
+
+Average Budget =
+AVERAGE('Fact Movie Performance'[budget])
+
+Total Profit =
+SUM('Fact Movie Performance'[profit])
+
+Average ROI =
+AVERAGEX(
+    FILTER(
+        'Fact Movie Performance',
+        NOT(ISBLANK('Fact Movie Performance'[roi_pct]))
+    ),
+    'Fact Movie Performance'[roi_pct]
+)
+
+Highest-Grossing Movie =
+MAXX(
+    TOPN(
+        1,
+        FILTER(
+            'Fact Movie Performance',
+            NOT(ISBLANK('Fact Movie Performance'[worldwide_revenue]))
+        ),
+        'Fact Movie Performance'[worldwide_revenue],
+        DESC
+    ),
+    RELATED('Dim Movie'[title])
+)
+
+Year-over-Year Revenue Growth =
+VAR CurrentRevenue = [Total Worldwide Revenue]
+VAR PriorRevenue =
+    CALCULATE(
+        [Total Worldwide Revenue],
+        DATEADD('Dim Date'[full_date], -1, YEAR)
+    )
+RETURN
+    DIVIDE(CurrentRevenue - PriorRevenue, PriorRevenue)

@@ -1,0 +1,14 @@
+issue,rule_applied,rows_affected,explanation
+Duplicate movie records,Repeated synthetic movie_id values retained for duplicate detection testing,250,Exact duplicate IDs were added across 250 unique source records to test duplicate handling.
+Missing budgets,Missing values retained as blank,801,Missing budgets are not replaced with arbitrary values.
+Missing ratings,Missing values retained as blank,704,Missing ratings are excluded from rating analyses until cleaning rules are implemented.
+Missing release dates,Missing values retained as blank,405,Missing dates are flagged and not converted to an assumed date.
+Zero or negative budgets,Invalid values retained for validation testing,1012,Rows include a mix of zero and negative budgets.
+Ratings outside 0-10,Invalid values retained for validation testing,76,Out-of-range ratings must be flagged or rejected.
+Negative domestic or international revenue,Invalid values retained for validation testing,527,Negative regional revenue values must not enter valid financial calculations.
+Revenue reconciliation mismatch,worldwide_revenue deliberately differs from domestic plus international,843,Inconsistent totals are reported rather than silently overwritten.
+Invalid runtimes,Unrealistic runtime values retained,Tested by generator,Values include 0 5 and 900 minutes.
+Inconsistent genres,Genre variants include different capitalization and Sci-Fi/Sci Fi mappings,Applied to synthetic rows,Standardization mapping is required during cleaning.
+Inconsistent countries,Country variants include USA US United States and UK United Kingdom,Applied to synthetic rows,Normalization mapping is required during cleaning.
+Incorrect release years,Some release_year values are 0 1900 or inconsistent with dates,Applied to synthetic rows,Date-year consistency is tested during cleaning.
+Mixed currencies,USD EUR and GBP values are included,Applied to synthetic rows,Currency normalization is required before financial comparisons.
